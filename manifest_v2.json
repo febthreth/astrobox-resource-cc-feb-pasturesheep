@@ -2,13 +2,14 @@
   "item": {
     "id": "cc.feb.pasturesheep",
     "restype": "quick_app",
-    "name": "羊了个羊",
+    "name": "萌萌叠叠消",
     "description": "玩家只需要在牌面中找到三个相同的图案，放进下方卡槽里进行消除。卡槽满了就会失败，所以不能只顾着眼前的图案，还得想好消除顺序。\n\n前面的关卡比较容易，后面会越来越难，有时候明明只差一组牌，却因为卡槽放满而重新开始。游戏一局时间不长，适合空闲时玩几分钟，也很适合和朋友比一比谁能坚持到最后。",
     "preview": [
       "media/屏幕截图 2026-12-31 234100.png",
       "media/屏幕截图 2026-12-31 234122.png",
       "media/屏幕截图 2026-12-31 234212.png",
-      "media/屏幕截图 2026-12-31 234234.png"
+      "media/屏幕截图 2026-12-31 234234.png",
+      "media/萌羊叠叠消-版权与IP声明.png"
     ],
     "icon": "media/icon.webp",
     "cover": "media/cover.png",
@@ -29,47 +30,47 @@
   "downloads": {
     "xmrw5": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-方屏款.rpk",
       "versionCode": 5
     },
     "xmrw6": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-方屏款.rpk",
       "versionCode": 5
     },
     "xmb10": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-胶囊屏款.rpk",
       "versionCode": 5
     },
     "xmb10nfc": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-胶囊屏款.rpk",
       "versionCode": 5
     },
     "xmb10p": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-方屏款.rpk",
       "versionCode": 5
     },
     "xmb11": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-胶囊屏款.rpk",
       "versionCode": 5
     },
     "xmb11nfc": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-胶囊屏款.rpk",
       "versionCode": 5
     },
     "xmb9": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-胶囊屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-胶囊屏款.rpk",
       "versionCode": 5
     },
     "xmb9p": {
       "version": "1.4",
-      "file_name": "downloads/羊了个羊-方屏款.rpk",
+      "file_name": "downloads/萌萌叠叠消-方屏款.rpk",
       "versionCode": 5
     }
   },
